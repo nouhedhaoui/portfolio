@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réalisations</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="haut">
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">N <span>D.</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="competences.html">Compétences & Parcours</a></li>
+                    <li><a href="realisations.html" class="active">Réalisations</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Mes Réalisations</h1>
+        <p class="intro-text">Découvrez une sélection de mes projets académiques et personnels.</p>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+
+        <section class="projects-grid">
+            <article class="card project-card" data-category="web">
+                <img src="images/projet1.jpg" alt="Site Vitrine Café">
+                <div class="card-content">
+                    <span class="project-date">Novembre 2026</span>
+                    <h3>Site Vitrine Café</h3>
+                    <p><strong>Contexte :</strong> Projet personnel de création d'identité web pour un salon de thé artisanal. Mon rôle était de concevoir la maquette et d'intégrer les pages responsives.</p>
+                    <p class="tech-tags"><strong>Outils :</strong> HTML5, CSS3, Flexbox</p>
+                    <a href="Site_Vitrine_Cafe/index.html" target="_blank" class="btn-outline">Voir le projet</a>
+                </div>
+            </article>
+
+            <article class="card project-card" data-category="web">
+                <img src="images/projet2.jpg" alt="Application Météo">
+                <div class="card-content">
+                    <span class="project-date">Octobre 2026</span>
+                    <h3>Application Météo</h3>
+                    <p><strong>Contexte :</strong> Interface interactive affichant les prévisions météorologiques en direct selon la ville choisie.</p>
+                    <p class="tech-tags"><strong>Outils :</strong> HTML5, CSS3, JavaScript</p>
+                    <a href="Application_Meteo/index.html" target="_blank" class="btn-outline">Voir la démo</a>
+                </div>
+            </article>
+
+            <article class="card project-card" data-category="design">
+                <img src="images/projet3.jpg" alt="Affiche Club Informatique">
+                <div class="card-content">
+                    <span class="project-date">Septembre 2026</span>
+                    <h3>Affiche Club Informatique</h3>
+                    <p><strong>Contexte :</strong> Conception graphique d'une affiche pour la journée portes ouvertes du club universitaire.</p>
+                    <a href="Affiche_Club_Informatique/affiche.html" target="_blank" class="btn-outline">Voir l'affiche</a>
+                </div>
+            </article>
+
+            <article class="card project-card" data-category="web">
+                <img src="images/projet4.jpg" alt="Portfolio Personnel">
+                <div class="card-content">
+                    <span class="project-date">Novembre 2026</span>
+                    <h3>Portfolio Personnel en ligne</h3>
+                    <p><strong>Contexte :</strong> Projet d'évaluation en Développement Web 1. Conception complète d'un site multi-pages respectant les standards W3C.</p>
+                    <p class="tech-tags"><strong>Outils :</strong> HTML5, CSS Grid, JS Pur</p>
+                    <a href="index.html" class="btn-outline">Visiter</a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Prénom NOM - Tous droits réservés.</p>
+            <div class="socials">
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="https://github.com" target="_blank">GitHub</a>
+            </div>
+            <a href="#haut" class="back-to-top">↑ Retour en haut</a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

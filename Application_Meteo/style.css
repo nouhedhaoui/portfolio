@@ -1,0 +1,135 @@
+:root {
+    --fond: #F7F3EE;
+    --chocolat: #4E342E;
+    --caramel: #795548;
+    --beige: #EAE0D5;
+    --texte: #2C1E1B;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+.weather-app {
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 480px;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(78, 52, 46, 0.12);
+    border: 2px solid var(--beige);
+    text-align: center;
+}
+
+h1 {
+    color: var(--chocolat);
+    margin-bottom: 0.3rem;
+}
+
+.subtitle {
+    color: var(--caramel);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+.search-box {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 1.5rem;
+}
+
+select, button {
+    padding: 0.7rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+select {
+    flex: 1;
+    border: 1px solid var(--caramel);
+    background-color: var(--fond);
+    color: var(--texte);
+}
+
+button {
+    background-color: var(--chocolat);
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: var(--caramel);
+}
+
+.current-weather {
+    background-color: var(--chocolat);
+    color: var(--fond);
+    padding: 1.8rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.weather-icon {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.temp {
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin: 0.3rem 0;
+}
+
+.desc {
+    color: var(--beige);
+    margin-bottom: 1rem;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid var(--caramel);
+    padding-top: 0.8rem;
+    font-size: 0.9rem;
+}
+
+.forecast h3 {
+    color: var(--chocolat);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.8rem;
+}
+
+.day-card {
+    background-color: var(--fond);
+    border: 1px solid var(--beige);
+    padding: 0.8rem;
+    border-radius: 8px;
+}
+
+.day-card strong {
+    display: block;
+    color: var(--chocolat);
+}

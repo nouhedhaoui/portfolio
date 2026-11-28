@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Météo Tunisie - Toutes les Villes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="weather-app">
+        <h1>Météo Tunisie</h1>
+        <p class="subtitle">Choisissez une ville parmi les 24 gouvernorats tunisiens</p>
+
+        <div class="search-box">
+            <select id="city-select" aria-label="Choisir une ville de Tunisie">
+                <option value="monastir">Monastir</option>
+                <option value="mahdia">Mahdia</option>
+                <option value="tataouine">Tataouine</option>
+                <option value="tunis">Tunis</option>
+                <option value="ariana">Ariana</option>
+                <option value="ben_arous">Ben Arous</option>
+                <option value="manouba">Manouba</option>
+                <option value="nabeul">Nabeul</option>
+                <option value="zaghouan">Zaghouan</option>
+                <option value="bizerte">Bizerte</option>
+                <option value="beja">Béja</option>
+                <option value="jendouba">Jendouba</option>
+                <option value="kef">Le Kef</option>
+                <option value="siliana">Siliana</option>
+                <option value="sousse">Sousse</option>
+                <option value="kairouan">Kairouan</option>
+                <option value="kasserine">Kasserine</option>
+                <option value="sidi_bouzid">Sidi Bouzid</option>
+                <option value="sfax">Sfax</option>
+                <option value="gabes">Gabès</option>
+                <option value="medenine">Médenine</option>
+                <option value="tozeur">Tozeur</option>
+                <option value="kebili">Kébili</option>
+                <option value="gafsa">Gafsa</option>
+            </select>
+            <button id="refresh-btn" type="button">Actualiser</button>
+        </div>
+
+        <section class="current-weather" id="weather-card">
+            <div class="weather-icon" id="weather-icon">☀️</div>
+            <h2 id="city-name">Monastir</h2>
+            <p class="temp" id="temperature">21°C</p>
+            <p class="desc" id="condition">Brise côtière agréable</p>
+            <div class="details">
+                <span>Humidité : <strong id="humidity">56%</strong></span>
+                <span>Vent : <strong id="wind">15 km/h</strong></span>
+            </div>
+        </section>
+
+        <section class="forecast">
+            <h3>Prévisions sur 3 jours</h3>
+            <div class="forecast-grid" id="forecast-grid"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
